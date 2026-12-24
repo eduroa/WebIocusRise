@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iocusrise.com/sitemap.xml

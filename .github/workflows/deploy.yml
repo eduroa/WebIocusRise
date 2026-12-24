@@ -12,13 +12,23 @@ jobs:
       - name: Descargar código del repositorio
         uses: actions/checkout@v4
 
-      - name: Subir archivos por SFTP a Namecheap
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar dependencias y compilar sitio de producción
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
+
+      - name: Subir archivos compilados por SFTP a Namecheap
         uses: wlixcc/SFTP-Deploy-Action@v1.2.5
         with:
           username: ${{ secrets.FTP_USERNAME }}
           server: ${{ secrets.FTP_SERVER }}
           password: ${{ secrets.FTP_PASSWORD }}
           port: ${{ secrets.FTP_PORT }}
-          local_path: './*'
+          local_path: './dist/*'
           remote_path: '/home/eduaprof/public_html/iocusrise.com'
           sftpArgs: '-o ConnectTimeout=10'

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.sitemaps.org/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://iocusrise.com/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://iocusrise.com/og-image.jpg</image:loc>
+      <image:title>iOcus Rise — Hard-Surface 3D Assets for Unreal Engine 4-5 and Unity</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/scifi-doors-vol-2/01.webp</image:loc>
+      <image:title>Sci-Fi Doors Pack Vol. 2 — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/control-panel-assets/01.webp</image:loc>
+      <image:title>Control Panel Assets Pack — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/turret-cobra-scifi/01.webp</image:loc>
+      <image:title>Turret Cobra Sci-Fi Pack — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/modular-industrial-pipes-01/01.webp</image:loc>
+      <image:title>Modular Industrial Pipes Pack 01 — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/power-energy-scifi/01.webp</image:loc>
+      <image:title>Power Energy Sci-Fi Pack — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/scifi-doors-vol-1/01.webp</image:loc>
+      <image:title>Sci-Fi Doors Pack Vol. 1 — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/scifi-decals-vol-1/01.webp</image:loc>
+      <image:title>Sci-Fi Decals Pack Vol. 1 — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/hdr-lights-studio/01.webp</image:loc>
+      <image:title>HDR Lights Studio Pack — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/scifi-props-vol-1/01.webp</image:loc>
+      <image:title>Sci-Fi Props Pack Vol. 1 — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/antenna-scifi/01.webp</image:loc>
+      <image:title>Antenna Sci-Fi — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/metal-barrels-pack/01.webp</image:loc>
+      <image:title>Metal Barrels Pack — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/trunk-photoscanned-vol-1/01.webp</image:loc>
+      <image:title>Trunk Photoscanned Vol. 1 — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/100-ground-textures-pbr/01.webp</image:loc>
+      <image:title>100 Ground Textures and PBR Material — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/300-noise-pattern-textures/01.webp</image:loc>
+      <image:title>300 Noise and Pattern Textures — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/30-sewer-hq-textures/01.webp</image:loc>
+      <image:title>30 Sewer HQ Textures — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/scifi-avatars-megapack/01.webp</image:loc>
+      <image:title>Sci-Fi Avatars Megapack — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/scifi-avatars-vol-1/01.webp</image:loc>
+      <image:title>Sci-Fi Characters Avatar Vol. 1 — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/scifi-avatars-vol-2/01.webp</image:loc>
+      <image:title>Sci-Fi Characters Avatar Vol. 2 — iOcus Rise</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://iocusrise.com/assets/products/hand-drawn-food-icons/01.webp</image:loc>
+      <image:title>Hand Drawn Food Icons — iOcus Rise</image:title>
+    </image:image>
+  </url>
+</urlset>

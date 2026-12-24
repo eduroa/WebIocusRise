@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #090C11;
+    color: #F1F5F9;
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    background-color: #090C11;
+    color: #F1F5F9;
+    font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  }
+
+  ::selection {
+    background-color: #04B7FC;
+    color: #07111D;
+  }
+}
+
+.font-orbital2-display {
+  font-family: 'Chakra Petch', system-ui, sans-serif;
+}
+
+.font-orbital2-body {
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+}
+
+.font-orbital2-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
