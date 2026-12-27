@@ -1,7 +1,14 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteCond %{HTTPS} !=on
-  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Redirect /index.html requests to /
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ https://iocusrise.com/ [R=301,L]
+
+  # Redirect HTTP and www to canonical HTTPS non-www domain
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\.iocusrise\.com$ [NC]
+  RewriteRule ^ https://iocusrise.com%{REQUEST_URI} [R=301,L]
 </IfModule>
 
 <IfModule mod_expires.c>
